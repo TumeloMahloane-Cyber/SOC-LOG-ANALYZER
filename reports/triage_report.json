@@ -1,0 +1,30 @@
+{
+  "source_log": "sample_logs\\auth.log",
+  "parsed_events": 8,
+  "malformed_lines": [],
+  "alerts": [
+    {
+      "ip": "203.0.113.45",
+      "failed_attempts_in_window": 4,
+      "total_failed": 4,
+      "window_seconds": 120,
+      "start_utc": "2026-12-16T08:05:01+00:00",
+      "end_utc": "2026-12-16T08:05:44+00:00",
+      "targeted_users": [
+        "admin"
+      ],
+      "severity": "HIGH",
+      "threat_context": "Matched known_bad_ips.txt"
+    }
+  ],
+  "potential_compromises": [
+    {
+      "ip": "203.0.113.45",
+      "user": "admin",
+      "service": "ssh",
+      "login_time_utc": "2026-12-16T08:06:02+00:00",
+      "seconds_after_burst_end": 18,
+      "followup_window_seconds": 300
+    }
+  ]
+}

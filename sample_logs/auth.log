@@ -1,0 +1,8 @@
+2026-12-16T08:01:10Z user=jdoe ip=10.0.0.15 status=SUCCESS service=ssh
+2026-12-16T08:05:01Z user=admin ip=203.0.113.45 status=FAILED service=ssh
+2026-12-16T08:05:14Z user=admin ip=203.0.113.45 status=FAILED service=ssh
+2026-12-16T08:05:29Z user=admin ip=203.0.113.45 status=FAILED service=ssh
+2026-12-16T08:05:44Z user=admin ip=203.0.113.45 status=FAILED service=ssh
+2026-12-16T08:06:02Z user=admin ip=203.0.113.45 status=SUCCESS service=ssh
+2026-12-16T08:12:30Z user=svc_app ip=198.51.100.12 status=FAILED service=ssh
+2026-12-16T08:15:00Z user=jdoe ip=10.0.0.15 status=SUCCESS service=ssh
